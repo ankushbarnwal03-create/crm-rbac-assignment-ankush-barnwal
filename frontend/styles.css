@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f6f8; color: #1d2330; }
+header { background: #1d2330; color: #fff; padding: 12px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+header h1 { font-size: 18px; margin: 0; }
+header .who { font-size: 13px; opacity: .85; flex: 1; }
+nav button { background: transparent; color: #cfd6e4; border: 0; padding: 6px 10px; cursor: pointer; border-radius: 6px; }
+nav button.active { background: #34405a; color: #fff; }
+main { padding: 20px; max-width: 1100px; margin: 0 auto; }
+h2 { margin-top: 0; font-size: 20px; }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid #e6e8ee; font-size: 14px; vertical-align: middle; }
+th { background: #eef1f6; font-weight: 600; }
+.toolbar { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
+.toolbar input { flex: 1; min-width: 200px; }
+input, select, textarea { padding: 8px; border: 1px solid #c9cfdb; border-radius: 6px; font: inherit; }
+textarea { width: 100%; }
+button { padding: 8px 12px; border: 0; border-radius: 6px; background: #3a6ff7; color: #fff; cursor: pointer; font: inherit; }
+button.secondary { background: #e6e8ee; color: #1d2330; }
+button.danger { background: #d64545; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+.panel { background: #fff; border-radius: 8px; padding: 16px; margin-bottom: 16px; display: grid; gap: 10px; grid-template-columns: 1fr 1fr; }
+.panel h3 { grid-column: 1 / -1; margin: 0; }
+.panel label { display: grid; gap: 4px; font-size: 13px; }
+.panel .full { grid-column: 1 / -1; }
+.check { display: flex !important; align-items: center; gap: 8px; }
+.actions { display: flex; gap: 6px; flex-wrap: wrap; }
+.login { max-width: 360px; margin: 80px auto; background: #fff; padding: 24px; border-radius: 10px; display: grid; gap: 12px; }
+.muted { color: #6b7385; font-size: 13px; }
+.error { color: #d64545; font-size: 13px; min-height: 18px; }
+#flash { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); background: #1d2330; color: #fff; padding: 10px 16px; border-radius: 8px; display: none; }
+#flash.show { display: block; }
+@media (max-width: 640px) { .panel { grid-template-columns: 1fr; } }

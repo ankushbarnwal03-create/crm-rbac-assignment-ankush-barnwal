@@ -1,0 +1,14 @@
+{
+  "name": "crm-rbac-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-tenant CRM with configurable permission templates (backend API)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/api.test.js"
+  }
+}
